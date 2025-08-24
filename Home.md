@@ -8,10 +8,10 @@ It’s not about silencing negative feedback—constructive criticism is vital f
 False or defamatory statements
 
 
-Reviews by individuals with no genuine customer experience
+### Reviews by individuals with no genuine customer experience
 
 
-Harassing, discriminatory, or illegal content
+### Harassing, discriminatory, or illegal content
 
 
 Violations of legal standards or Google's own review policies
